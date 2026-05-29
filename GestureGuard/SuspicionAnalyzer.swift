@@ -86,7 +86,7 @@ class SuspicionAnalyzer: ObservableObject {
         var matched = Set<UUID>()
 
         for obs in observations {
-            let bbox = obs.boundingBox
+            let bbox = boundingBoxFromPose(obs)
 
             // Find best IoU match
             var bestIdx: Int? = nil
@@ -245,6 +245,18 @@ class SuspicionAnalyzer: ObservableObject {
         let dx = a.location.x - b.location.x
         let dy = a.location.y - b.location.y
         return sqrt(dx * dx + dy * dy)
+    }
+
+    private func boundingBoxFromPose(_ obs: VNHumanBodyPoseObservation) -> CGRect {
+        guard let joints = try? obs.recognizedPoints(.all) else { return CGRect(x: 0.1, y: 0.1, width: 0.3, height: 0.6) }
+        let pts = joints.values.filter { $0.confidence > 0.1 }.map { $0.location }
+        guard !pts.isEmpty else { return CGRect(x: 0.1, y: 0.1, width: 0.3, height: 0.6) }
+        let xs = pts.map { $0.x }; let ys = pts.map { $0.y }
+        let pad: CGFloat = 0.05
+        let x = max(0, xs.min()! - pad); let y = max(0, ys.min()! - pad)
+        let w = min(1 - x, xs.max()! - xs.min()! + pad * 2)
+        let h = min(1 - y, ys.max()! - ys.min()! + pad * 2)
+        return CGRect(x: x, y: y, width: w, height: h)
     }
 
     private func iou(_ a: CGRect, _ b: CGRect) -> CGFloat {
