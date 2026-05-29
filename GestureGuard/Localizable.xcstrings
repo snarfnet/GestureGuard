@@ -1,0 +1,132 @@
+{
+  "sourceLanguage" : "en",
+  "strings" : {
+    "Normal" : {
+      "localizations" : {
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "通常" } }
+      }
+    },
+    "Suspicious" : {
+      "localizations" : {
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "怪しい" } }
+      }
+    },
+    "Very Suspicious" : {
+      "localizations" : {
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "凄く怪しい" } }
+      }
+    },
+    "gesture.pocket" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : { "stringUnit" : { "state" : "translated", "value" : "Pocket reach" } },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "ポケットへの手の動き" } }
+      }
+    },
+    "gesture.headscan" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : { "stringUnit" : { "state" : "translated", "value" : "Looking around" } },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "周囲の確認" } }
+      }
+    },
+    "gesture.concealment" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : { "stringUnit" : { "state" : "translated", "value" : "Body concealment" } },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "身体遮蔽動作" } }
+      }
+    },
+    "Real-time motion analysis for theft prevention" : {
+      "localizations" : {
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "リアルタイム動作解析で万引きを防止" } }
+      }
+    },
+    "Start Monitoring" : {
+      "localizations" : {
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "監視を開始" } }
+      }
+    },
+    "Stop & Report" : {
+      "localizations" : {
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "停止 & レポート" } }
+      }
+    },
+    "Person" : {
+      "localizations" : {
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "人物" } }
+      }
+    },
+    "Camera Access Required" : {
+      "localizations" : {
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "カメラの許可が必要です" } }
+      }
+    },
+    "Open Settings" : {
+      "localizations" : {
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "設定を開く" } }
+      }
+    },
+    "Cancel" : {
+      "localizations" : {
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "キャンセル" } }
+      }
+    },
+    "Please allow camera access in Settings to use GestureGuard." : {
+      "localizations" : {
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "設定アプリでカメラのアクセスを許可してください。" } }
+      }
+    },
+    "Incident Report" : {
+      "localizations" : {
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "インシデントレポート" } }
+      }
+    },
+    "Duration" : {
+      "localizations" : {
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "監視時間" } }
+      }
+    },
+    "Persons" : {
+      "localizations" : {
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "検出人数" } }
+      }
+    },
+    "Persons Detected" : {
+      "localizations" : {
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "検出人数" } }
+      }
+    },
+    "Suspicious Events" : {
+      "localizations" : {
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "怪しい検出数" } }
+      }
+    },
+    "Very Suspicious Events" : {
+      "localizations" : {
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "凄く怪しい検出数" } }
+      }
+    },
+    "No suspicious activity detected." : {
+      "localizations" : {
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "不審な動作は検出されませんでした。" } }
+      }
+    },
+    "Event Log" : {
+      "localizations" : {
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "イベントログ" } }
+      }
+    },
+    "Export PDF" : {
+      "localizations" : {
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "PDFで書き出す" } }
+      }
+    },
+    "New Session" : {
+      "localizations" : {
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "新しい監視を開始" } }
+      }
+    }
+  },
+  "version" : "1.0"
+}

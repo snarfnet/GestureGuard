@@ -1,0 +1,32 @@
+name: GestureGuard
+options:
+  bundleIdPrefix: com.tokyonasu
+  deploymentTarget:
+    iOS: "16.0"
+settings:
+  base:
+    PRODUCT_BUNDLE_IDENTIFIER: com.tokyonasu.gestureguard
+    MARKETING_VERSION: 1.0
+    CURRENT_PROJECT_VERSION: 1
+    SWIFT_VERSION: 5.9
+    DEVELOPMENT_TEAM: 83VGKGSQUH
+    CODE_SIGN_STYLE: Automatic
+targets:
+  GestureGuard:
+    type: application
+    platform: iOS
+    sources:
+      - GestureGuard
+    info:
+      path: GestureGuard/Info.plist
+      properties:
+        CFBundleDisplayName: GestureGuard
+        CFBundleShortVersionString: "$(MARKETING_VERSION)"
+        CFBundleVersion: "$(CURRENT_PROJECT_VERSION)"
+        UILaunchScreen: {}
+        UISupportedInterfaceOrientations:
+          - UIInterfaceOrientationPortrait
+          - UIInterfaceOrientationLandscapeLeft
+          - UIInterfaceOrientationLandscapeRight
+        NSCameraUsageDescription: "GestureGuard uses the camera to monitor for suspicious movements in real time."
+        UIUserInterfaceStyle: Dark
